@@ -1,0 +1,8 @@
+@font-face {
+  font-family: 'komorebi';
+  src:
+    url('../assets/fonts/komorebi-gothic-P.woff') format('woff'),
+    url('../assets/fonts/komorebi-gothic-P.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+}
